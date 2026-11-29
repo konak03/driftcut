@@ -56,8 +56,13 @@ Kick, YouTube ve Twitch yayınlarından dikey **Shorts / Reels / TikTok** videol
   kendi kurgusu ve ayarları; tümü tek seferde ayrı videolar olarak dışa aktarılır
 - **Ek görüntüleyiciler:** Program, Kaynak karesi, Kapsamlar (dalga biçimi, RGB parade, histogram, vektörskop) ve
   Referans (bölünmüş karşılaştırma); yüzen pencere, Kadraj yerine kenetli ya da yan monitöre ayrı pencere / tam ekran
-- **3B nesneler:** küp, küre, silindir, koni, piramit, halka, resimli kart ve kalın 3B yazı; mat / parlak / metal /
-  tel kafes malzeme, ışık, perspektif, dönme / sallanma / süzülme hareketleri; çıktı önizlemenin aynısı
+- **3B nesneler:** küp, küre, elmas, jeton, resimli kart, kalın 3B yazı, yıldız, kalp, ok, şimşek, konuşma balonu ve
+  PNG logodan 3B; mat / parlak / metal / cam / neon / holografik / çizgi film / tel kafes malzeme, parıltı, gölge,
+  hazır hareketler (dön, zıpla, nabız, sarkaç, takla, düşüp sek, dönerek gel / çık) ve açılara anahtar kare;
+  çıktı önizlemenin aynısı
+- **3B altyazı:** takla, kelime kelime takla, menteşe, yerden kalkar, kapı gibi açılır, kart çevirme, sallanma;
+  3B derinlik (blok yazı); önizleme çıktıdaki perspektifi birebir çizer
+- **Sayı kutuları:** kaydırıcıların değer kutusuna tıkla ve sayı yaz ya da kutuyu sürükleyerek değiştir
 - **Pro arayüz (isteğe bağlı):** kurgu programlarındaki gibi düz, sıkı koyu gri paneller; menü çubuğu (bütün komutlar
   kısayollarıyla), kare kare zaman kodu (tıkla, yaz: oraya git), V1 / A1 iz adları, üst barda çalışma alanı sekmeleri
 - Kişiselleştirme: renk temaları, arka plan resmi, arayüz ölçeği, kısayolları değiştirme, ayarları başka bilgisayara taşıma
