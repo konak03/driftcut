@@ -63,6 +63,8 @@ Kick, YouTube ve Twitch yayınlarından dikey **Shorts / Reels / TikTok** videol
 - **3B altyazı:** takla, kelime kelime takla, menteşe, yerden kalkar, kapı gibi açılır, kart çevirme, sallanma;
   3B derinlik (blok yazı); önizleme çıktıdaki perspektifi birebir çizer
 - **Konuşmacılar:** videoda birden çok kişi konuşuyorsa her kişinin altyazısı kendi renginde (Alt + 1…9 ile hızlı atama)
+- **Çoklu seçim:** Ctrl / Shift + tık, boş şeritte kutuyla seçme, Ctrl + A; seçilenleri birlikte taşı, sil, kopyala /
+  yapıştır, çoğalt (aralıklar korunur, tek adımda geri alınır); altyazı satırlarına konuşmacı rengi hepsine birden
 - **Sayı kutuları:** kaydırıcıların değer kutusuna tıkla ve sayı yaz ya da kutuyu sürükleyerek değiştir
 - **Pro arayüz (isteğe bağlı):** kurgu programlarındaki gibi düz, sıkı koyu gri paneller; menü çubuğu (bütün komutlar
   kısayollarıyla), kare kare zaman kodu (tıkla, yaz: oraya git), V1 / A1 iz adları, üst barda çalışma alanı sekmeleri
